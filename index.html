@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Banking Application</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-blue-600 text-white p-4 flex justify-between items-center">
+    <h1 class="text-xl font-bold">SmartBank</h1>
+    <nav>
+      <a href="#" class="px-3">Home</a>
+      <a href="#" class="px-3">Accounts</a>
+      <a href="#" class="px-3">Transactions</a>
+      <a href="#" class="px-3">Interest</a>
+      <a href="#" class="px-3">Notifications</a>
+    </nav>
+  </header>
+
+  <!-- Dashboard -->
+  <main class="p-6 grid grid-cols-3 gap-6">
+    <!-- Account Summary -->
+    <section class="col-span-2 bg-white shadow p-6 rounded-2xl">
+      <h2 class="text-lg font-semibold mb-4">Account Dashboard</h2>
+      <p>Account Type: Savings</p>
+      <p>Balance: ₹15,000</p>
+
+      <div class="mt-4 space-x-4">
+        <button class="bg-green-500 text-white px-4 py-2 rounded">Deposit</button>
+        <button class="bg-red-500 text-white px-4 py-2 rounded">Withdraw</button>
+        <button class="bg-blue-500 text-white px-4 py-2 rounded">Transfer</button>
+        <button class="bg-gray-400 text-white px-4 py-2 rounded">Undo</button>
+      </div>
+    </section>
+
+    <!-- Notifications -->
+    <aside class="bg-white shadow p-6 rounded-2xl">
+      <h2 class="text-lg font-semibold mb-4">Notifications</h2>
+      <ul class="space-y-2 text-sm">
+        <li>₹2000 deposited successfully.</li>
+        <li>Balance updated: ₹15,000.</li>
+        <li>Interest added: ₹150.</li>
+      </ul>
+    </aside>
+  </main>
+</body>
+</html>
